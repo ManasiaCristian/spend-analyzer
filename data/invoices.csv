@@ -1,0 +1,417 @@
+invoice,supplier,date,description,amount
+INV-0376,SWIFT COURIERS SRL,15/03/2026,Parcel delivery,"244,98"
+INV-0164,Swift  Couriers,19/03/2026,Parcel delivery,157.70
+INV-0043,Penrose Consulting LLP,03/03/2026,Advisory hours,8368.44
+INV-0027,Bright Cleaning,2026-02-01,Office cleaning,376.24
+INV-0210,Desk & Chair Co,03/09/2026,Office furniture,"639,56"
+INV-0360,DESK & CHAIR CO.,2026-01-15,Office furniture,"2.117,46"
+INV-0015,Northwind Paper Ltd,19.05.2026,Printer paper,210.68
+INV-0312,Desk & Chair Co,26/06/2026,Office furniture,2441.24
+INV-0213,DESK & CHAIR CO.,25.01.2026,Office furniture,1645.35
+INV-0205,Northwind Paper Ltd.,2026-01-28,Printer paper,310.74
+INV-0323,DESK & CHAIR CO.,25.09.2026,Office furniture,"242,54"
+INV-0380,blue cloud hosting inc.,11.04.2026,Cloud servers,2762.02
+INV-0242,NORTHWIND PAPER,2026-02-27,Printer paper,78.40
+INV-0396,blue cloud hosting inc.,27/04/2026,Cloud servers,1356.38
+INV-0017,Penrose Consulting,17/07/2026,Advisory hours,8209.28
+INV-0192,Blue Cloud Hosting,04/06/2026,Cloud servers,1292.62
+INV-0065,Blue Cloud Hosting,2026-08-09,Cloud servers,3981.63
+INV-0377,DESK & CHAIR CO.,2026-03-13,Office furniture,1191.07
+INV-0186,NORTHWIND PAPER,2026-07-06,Printer paper,272.01
+INV-0034,Desk & Chair Co,05.07.2026,Office furniture,494.52
+INV-0196,blue cloud hosting inc.,2026-07-16,Cloud servers,"2.013,54"
+INV-0074,SWIFT COURIERS SRL,2026-10-11,Parcel delivery,113.17
+INV-0073,DESK & CHAIR CO.,2026-04-24,Office furniture,306.56
+INV-0363,Swift  Couriers,10/07/2026,Parcel delivery,"75,40"
+INV-0353,Bright Cleaning GmbH,19/02/2026,Office cleaning,678.60
+INV-0070,Bright Cleaning,13.05.2026,Office cleaning,462.38
+INV-0126,Blue Cloud Hosting,08.10.2026,Cloud servers,"1.496,46"
+INV-0014,Penrose Consulting,2026-06-29,Advisory hours,6160.59
+INV-0134,blue cloud hosting inc.,2026-02-25,Cloud servers,"1.593,78"
+INV-0089,Penrose Consulting LLP,13/04/2026,Advisory hours,3737.26
+INV-0010,Penrose Consulting,05/05/2026,Advisory hours,2572.99
+INV-0315,Northwind Paper Ltd,24/07/2026,Printer paper,"148,15"
+INV-0101,Bright Cleaning,2026-09-10,Office cleaning,"638,21"
+INV-0221,Bright Cleaning GmbH,2026-04-27,Office cleaning,"545,01"
+INV-0124,Blue Cloud Hosting,26.11.2026,Cloud servers,"1.401,14"
+INV-0237,Desk & Chair Co,2026-01-08,Office furniture,548.96
+INV-0391,Swift Couriers SRL,12.10.2026,Parcel delivery,"207,03"
+INV-0098,SWIFT COURIERS SRL,02.01.2026,Parcel delivery,"122,38"
+INV-0219,Penrose Consulting,01.01.2026,Advisory hours,"7.229,84"
+INV-0048,Desk & Chair Co,08.10.2026,Office furniture,"457,81"
+INV-0385,Penrose Consulting,2026-05-17,Advisory hours,3738.38
+INV-0071,Swift Couriers SRL,15/02/2026,Parcel delivery,80.58
+INV-0118,DESK & CHAIR CO.,2026-06-11,Office furniture,596.15
+INV-0206,Northwind Paper Ltd,2026-02-03,Printer paper,398.60
+INV-0117,NORTHWIND PAPER,27/05/2026,Printer paper,"268,59"
+INV-0345,Desk & Chair Co,2026-02-14,Office furniture,1409.96
+INV-0324,Penrose Consulting,27.07.2026,Advisory hours,"5.125,30"
+INV-0036,SWIFT COURIERS SRL,27.03.2026,Parcel delivery,"98,59"
+INV-0243,Penrose Consulting LLP,15.01.2026,Advisory hours,"2.216,09"
+INV-0121,Penrose Consulting LLP,2026-05-27,Advisory hours,5399.03
+INV-0055,DESK & CHAIR CO.,2026-02-01,Office furniture,916.06
+INV-0349,Blue Cloud Hosting,2026-05-07,Cloud servers,1038.24
+INV-0149,Bright Cleaning GmbH,28/01/2026,Office cleaning,385.18
+INV-0248,Blue Cloud Hosting Inc,31/05/2026,Cloud servers,1889.33
+INV-0341,Swift  Couriers,08.10.2026,Parcel delivery,175.89
+INV-0273,Penrose Consulting LLP,21.10.2026,Advisory hours,6111.99
+INV-0163,Bright Cleaning GmbH,10.09.2026,Office cleaning,353.08
+INV-0120,Northwind Paper Ltd.,2026-01-26,Printer paper,376.05
+INV-0279,Bright Cleaning GmbH,24.02.2026,Office cleaning,315.26
+INV-0115,SWIFT COURIERS SRL,2026-02-03,Parcel delivery,107.33
+INV-0358,Bright Cleaning GmbH,04.04.2026,Office cleaning,"479,34"
+INV-0107,Northwind Paper Ltd.,31/08/2026,Printer paper,46.30
+INV-0087,Swift Couriers SRL,06/05/2026,Parcel delivery,23.09
+INV-0390,Blue Cloud Hosting Inc,15/02/2026,Cloud servers,"1.593,47"
+INV-0231,Blue Cloud Hosting Inc,18.09.2026,Cloud servers,1859.09
+INV-0291,Blue Cloud Hosting,17.05.2026,Cloud servers,3083.02
+INV-0185,NORTHWIND PAPER,09/06/2026,Printer paper,308.32
+INV-0184,Penrose Consulting,19/05/2026,Advisory hours,"4.868,52"
+INV-0251,NORTHWIND PAPER,12.08.2026,Printer paper,"226,70"
+INV-0257,Bright Cleaning,2026-10-15,Office cleaning,614.77
+INV-0365,Bright Cleaning GmbH,2026-04-10,Office cleaning,"619,54"
+INV-0033,Swift Couriers SRL,2026-09-03,Parcel delivery,"209,78"
+INV-0190,DESK & CHAIR CO.,09/07/2026,Office furniture,"1.882,54"
+INV-0039,Swift  Couriers,30/08/2026,Parcel delivery,75.91
+INV-0208,Penrose Consulting,2026-04-24,Advisory hours,2458.61
+INV-0250,Desk & Chair Co,01/09/2026,Office furniture,2150.74
+INV-0258,Bright Cleaning,22.07.2026,Office cleaning,656.74
+INV-0284,Northwind Paper Ltd,2026-05-10,Printer paper,138.77
+INV-0177,Blue Cloud Hosting,08.02.2026,Cloud servers,2053.93
+INV-0383,Penrose Consulting,29.01.2026,Advisory hours,5629.21
+INV-0334,Penrose Consulting,27.03.2026,Advisory hours,3014.35
+INV-0158,Blue Cloud Hosting Inc,17/11/2026,Cloud servers,"3.276,67"
+INV-0335,Blue Cloud Hosting,19/11/2026,Cloud servers,3385.73
+INV-0254,Northwind Paper Ltd,28/06/2026,Printer paper,216.70
+INV-0261,Desk & Chair Co,01/11/2026,Office furniture,1923.02
+INV-0109,DESK & CHAIR CO.,2026-02-16,Office furniture,483.09
+INV-0277,Bright Cleaning,05.09.2026,Office cleaning,482.08
+INV-0006,Bright Cleaning GmbH,2026-03-15,Office cleaning,516.27
+INV-0220,Penrose Consulting LLP,2026-08-10,Advisory hours,4923.81
+INV-0395,Northwind Paper Ltd.,04.03.2026,Printer paper,83.76
+INV-0310,Swift Couriers SRL,11/08/2026,Parcel delivery,"95,36"
+INV-0370,Blue Cloud Hosting Inc,17/05/2026,Cloud servers,"2.196,62"
+INV-0364,blue cloud hosting inc.,2026-08-14,Cloud servers,"1.639,22"
+INV-0050,SWIFT COURIERS SRL,19/04/2026,Parcel delivery,"83,85"
+INV-0304,DESK & CHAIR CO.,04.01.2026,Office furniture,526.84
+INV-0381,Bright Cleaning GmbH,21.05.2026,Office cleaning,"370,13"
+INV-0025,DESK & CHAIR CO.,13.11.2026,Office furniture,1689.17
+INV-0143,Swift Couriers SRL,27/04/2026,Parcel delivery,171.83
+INV-0009,Bright Cleaning GmbH,2026-10-27,Office cleaning,669.38
+INV-0227,Penrose Consulting,2026-10-24,Advisory hours,5106.28
+INV-0238,Penrose Consulting LLP,17/06/2026,Advisory hours,3343.56
+INV-0081,SWIFT COURIERS SRL,21.04.2026,Parcel delivery,245.87
+INV-0311,SWIFT COURIERS SRL,01/07/2026,Parcel delivery,209.52
+INV-0005,Desk & Chair Co,23/07/2026,Office furniture,"266,53"
+INV-0127,Northwind Paper Ltd.,2026-06-13,Printer paper,"126,09"
+INV-0036,SWIFT COURIERS SRL,27.03.2026,Parcel delivery,"98,59"
+INV-0046,blue cloud hosting inc.,2026-01-15,Cloud servers,1368.57
+INV-0375,Northwind Paper Ltd,19.07.2026,Printer paper,144.19
+INV-0218,SWIFT COURIERS SRL,24/11/2026,Parcel delivery,242.00
+INV-0392,Penrose Consulting,10.04.2026,Advisory hours,3829.94
+INV-0042,Northwind Paper Ltd.,2026-09-03,Printer paper,367.31
+INV-0170,Penrose Consulting LLP,03/10/2026,Advisory hours,7928.91
+INV-0099,NORTHWIND PAPER,2026-09-27,Printer paper,63.78
+INV-0903,Bright Cleaning,2026-05-06,Office cleaning,n/a
+INV-0271,Blue Cloud Hosting Inc,2026-09-14,Cloud servers,"3.940,73"
+INV-0340,Northwind Paper Ltd.,2026-05-28,Printer paper,339.96
+INV-0202,Bright Cleaning,24/07/2026,Office cleaning,"342,83"
+INV-0373,Penrose Consulting LLP,19/04/2026,Advisory hours,5919.60
+INV-0295,Northwind Paper Ltd,17.10.2026,Printer paper,366.09
+INV-0369,Penrose Consulting LLP,30/01/2026,Advisory hours,3261.68
+INV-0316,DESK & CHAIR CO.,31.01.2026,Office furniture,2004.21
+INV-0060,Penrose Consulting,25.09.2026,Advisory hours,8135.75
+INV-0189,Desk & Chair Co,14.03.2026,Office furniture,1655.57
+INV-0246,blue cloud hosting inc.,2026-04-16,Cloud servers,"1.529,80"
+INV-0067,Bright Cleaning,14.08.2026,Office cleaning,581.26
+INV-0384,Bright Cleaning,2026-02-16,Office cleaning,306.18
+INV-0022,Blue Cloud Hosting Inc,2026-02-12,Cloud servers,"1.446,27"
+INV-0183,Desk & Chair Co,21/03/2026,Office furniture,"1.652,08"
+INV-0200,Swift Couriers SRL,17.08.2026,Parcel delivery,"133,34"
+INV-0161,Penrose Consulting LLP,2026-06-12,Advisory hours,"8.469,60"
+INV-0378,Swift  Couriers,11.08.2026,Parcel delivery,24.53
+INV-0169,blue cloud hosting inc.,2026-03-10,Cloud servers,2192.21
+INV-0172,Blue Cloud Hosting Inc,13/08/2026,Cloud servers,"1.667,03"
+INV-0038,Bright Cleaning GmbH,2026-04-27,Office cleaning,379.97
+INV-0308,Blue Cloud Hosting Inc,18/01/2026,Cloud servers,1561.42
+INV-0193,Northwind Paper Ltd.,08.11.2026,Printer paper,373.42
+INV-0269,Penrose Consulting LLP,02/06/2026,Advisory hours,"5.044,46"
+INV-0037,Swift Couriers SRL,2026-11-22,Parcel delivery,67.41
+INV-0270,Blue Cloud Hosting,18.07.2026,Cloud servers,"2.338,14"
+INV-0324,Penrose Consulting,27.07.2026,Advisory hours,"5.125,30"
+INV-0069,Swift  Couriers,2026-05-20,Parcel delivery,24.30
+INV-0339,Swift Couriers SRL,01.01.2026,Parcel delivery,"90,56"
+INV-0180,Northwind Paper Ltd,03/11/2026,Printer paper,303.60
+INV-0051,SWIFT COURIERS SRL,06/10/2026,Parcel delivery,"113,47"
+INV-0008,NORTHWIND PAPER,13/11/2026,Printer paper,114.15
+INV-0293,blue cloud hosting inc.,04.06.2026,Cloud servers,1892.99
+INV-0207,Blue Cloud Hosting Inc,09.09.2026,Cloud servers,1792.43
+INV-0102,Desk & Chair Co,20/11/2026,Office furniture,"1.660,49"
+INV-0078,Northwind Paper Ltd.,09.05.2026,Printer paper,"53,30"
+INV-0002,Swift Couriers SRL,2026-10-26,Parcel delivery,28.63
+INV-0294,NORTHWIND PAPER,2026-07-05,Printer paper,94.99
+INV-0079,Blue Cloud Hosting Inc,21.09.2026,Cloud servers,2371.76
+INV-0001,SWIFT COURIERS SRL,2026-03-19,Parcel delivery,"107,78"
+INV-0225,NORTHWIND PAPER,02/02/2026,Printer paper,269.76
+INV-0302,Bright Cleaning GmbH,30/04/2026,Office cleaning,630.82
+INV-0217,blue cloud hosting inc.,12/11/2026,Cloud servers,"3.205,14"
+INV-0399,Swift  Couriers,25.07.2026,Parcel delivery,71.49
+INV-0091,SWIFT COURIERS SRL,2026-11-19,Parcel delivery,69.71
+INV-0028,Northwind Paper Ltd.,2026-06-24,Printer paper,"256,26"
+INV-0155,Blue Cloud Hosting,2026-07-14,Cloud servers,2005.55
+INV-0253,Swift  Couriers,2026-03-29,Parcel delivery,117.47
+INV-0298,Blue Cloud Hosting,20.08.2026,Cloud servers,"1.973,98"
+INV-0337,Penrose Consulting,08.01.2026,Advisory hours,7819.02
+INV-0047,DESK & CHAIR CO.,2026-11-02,Office furniture,2453.72
+INV-0106,Bright Cleaning GmbH,27/08/2026,Office cleaning,606.87
+INV-0397,Blue Cloud Hosting,10.01.2026,Cloud servers,3806.50
+INV-0130,Blue Cloud Hosting Inc,2026-09-15,Cloud servers,2540.60
+INV-0054,Northwind Paper Ltd.,2026-03-18,Printer paper,102.04
+INV-0175,NORTHWIND PAPER,03/01/2026,Printer paper,210.91
+INV-0901,Swift Couriers,31/02/2026,Parcel delivery,20.00
+INV-0361,Northwind Paper Ltd,16.03.2026,Printer paper,"154,37"
+INV-0041,blue cloud hosting inc.,29.08.2026,Cloud servers,"1.509,79"
+INV-0162,Blue Cloud Hosting,24/02/2026,Cloud servers,2373.09
+INV-0268,Blue Cloud Hosting Inc,22/02/2026,Cloud servers,"1.505,84"
+INV-0131,Swift  Couriers,08/05/2026,Parcel delivery,105.37
+INV-0191,Blue Cloud Hosting,24/09/2026,Cloud servers,"1.432,53"
+INV-0367,Bright Cleaning,12/01/2026,Office cleaning,551.35
+INV-0168,NORTHWIND PAPER,2026-08-04,Printer paper,219.45
+INV-0029,Desk & Chair Co,2026-02-21,Office furniture,2380.03
+INV-0356,Northwind Paper Ltd.,2026-11-03,Printer paper,270.34
+INV-0132,NORTHWIND PAPER,07.03.2026,Printer paper,51.61
+INV-0368,Blue Cloud Hosting,2026-09-02,Cloud servers,1258.39
+INV-0020,Blue Cloud Hosting Inc,18/08/2026,Cloud servers,"2.145,10"
+INV-0094,Penrose Consulting LLP,08.08.2026,Advisory hours,7136.96
+INV-0352,Blue Cloud Hosting,17/10/2026,Cloud servers,2407.58
+INV-0093,SWIFT COURIERS SRL,13.11.2026,Parcel delivery,"166,16"
+INV-0371,DESK & CHAIR CO.,2026-06-01,Office furniture,"936,10"
+INV-0128,Northwind Paper Ltd,31/07/2026,Printer paper,177.82
+INV-0136,Northwind Paper Ltd,01.01.2026,Printer paper,"321,63"
+INV-0379,Blue Cloud Hosting Inc,12.03.2026,Cloud servers,3514.45
+INV-0088,Blue Cloud Hosting,01.01.2026,Cloud servers,"1.939,53"
+INV-0362,Penrose Consulting LLP,02/06/2026,Advisory hours,6128.50
+INV-0160,Swift Couriers SRL,20/05/2026,Parcel delivery,93.72
+INV-0113,Swift  Couriers,03/03/2026,Parcel delivery,"212,45"
+INV-0328,Northwind Paper Ltd.,2026-03-08,Printer paper,"210,04"
+INV-0336,DESK & CHAIR CO.,20.06.2026,Office furniture,"837,11"
+INV-0108,Swift Couriers SRL,2026-07-18,Parcel delivery,64.31
+INV-0351,Northwind Paper Ltd,2026-06-26,Printer paper,141.00
+INV-0040,Penrose Consulting LLP,2026-06-28,Advisory hours,8685.00
+INV-0147,SWIFT COURIERS SRL,2026-06-01,Parcel delivery,40.62
+INV-0393,blue cloud hosting inc.,2026-08-16,Cloud servers,1218.88
+INV-0321,Penrose Consulting LLP,13/05/2026,Advisory hours,"8.037,15"
+INV-0902,,2026-03-04,Printer paper,55.00
+INV-0389,Penrose Consulting LLP,2026-09-11,Advisory hours,"5.125,07"
+INV-0096,Northwind Paper Ltd,22/01/2026,Printer paper,87.91
+INV-0105,Penrose Consulting,22/04/2026,Advisory hours,"6.729,95"
+INV-0026,DESK & CHAIR CO.,20.07.2026,Office furniture,1085.46
+INV-0059,SWIFT COURIERS SRL,2026-08-20,Parcel delivery,134.42
+INV-0135,Penrose Consulting LLP,28.11.2026,Advisory hours,7925.56
+INV-0349,Blue Cloud Hosting,2026-05-07,Cloud servers,1038.24
+INV-0247,Penrose Consulting LLP,20.11.2026,Advisory hours,"4.011,56"
+INV-0240,Bright Cleaning GmbH,30/04/2026,Office cleaning,528.14
+INV-0301,Northwind Paper Ltd,13/08/2026,Printer paper,"281,64"
+INV-0090,Northwind Paper Ltd,15/03/2026,Printer paper,"183,82"
+INV-0174,DESK & CHAIR CO.,2026-04-29,Office furniture,"1.676,66"
+INV-0153,Bright Cleaning GmbH,2026-07-11,Office cleaning,693.99
+INV-0096,Northwind Paper Ltd,22/01/2026,Printer paper,87.91
+INV-0092,Penrose Consulting,2026-11-02,Advisory hours,4726.62
+INV-0307,NORTHWIND PAPER,19/06/2026,Printer paper,"331,10"
+INV-0100,SWIFT COURIERS SRL,01.05.2026,Parcel delivery,"186,39"
+INV-0317,blue cloud hosting inc.,2026-11-17,Cloud servers,2988.47
+INV-0176,Northwind Paper Ltd.,31.05.2026,Printer paper,"123,84"
+INV-0187,Northwind Paper Ltd,11/08/2026,Printer paper,364.59
+INV-0374,Blue Cloud Hosting Inc,2026-07-06,Cloud servers,"2.239,38"
+INV-0288,Blue Cloud Hosting Inc,29/08/2026,Cloud servers,2890.82
+INV-0133,Bright Cleaning,01/01/2026,Office cleaning,329.26
+INV-0112,Bright Cleaning,27/07/2026,Office cleaning,"420,78"
+INV-0338,Bright Cleaning GmbH,07/05/2026,Office cleaning,450.67
+INV-0275,Northwind Paper Ltd.,2026-08-21,Printer paper,"195,71"
+INV-0400,SWIFT COURIERS SRL,2026-07-25,Parcel delivery,"214,19"
+INV-0306,Blue Cloud Hosting Inc,23.11.2026,Cloud servers,2017.16
+INV-0290,Swift  Couriers,08/10/2026,Parcel delivery,167.66
+INV-0331,Swift Couriers SRL,27.01.2026,Parcel delivery,"183,54"
+INV-0128,Northwind Paper Ltd,31/07/2026,Printer paper,177.82
+INV-0230,DESK & CHAIR CO.,11.04.2026,Office furniture,"484,33"
+INV-0145,Northwind Paper Ltd,30/05/2026,Printer paper,306.09
+INV-0289,Penrose Consulting,24/11/2026,Advisory hours,7814.89
+INV-0013,NORTHWIND PAPER,09/02/2026,Printer paper,315.25
+INV-0327,Northwind Paper Ltd,2026-01-05,Printer paper,"286,15"
+INV-0394,Northwind Paper Ltd.,20/05/2026,Printer paper,84.30
+INV-0234,Penrose Consulting,20.01.2026,Advisory hours,2862.87
+INV-0229,Blue Cloud Hosting Inc,23.03.2026,Cloud servers,1080.98
+INV-0110,DESK & CHAIR CO.,2026-11-20,Office furniture,1345.55
+INV-0287,Bright Cleaning GmbH,25.08.2026,Office cleaning,"384,81"
+INV-0217,blue cloud hosting inc.,12/11/2026,Cloud servers,"3.205,14"
+INV-0388,Penrose Consulting,2026-07-15,Advisory hours,6034.18
+INV-0215,Penrose Consulting,21/07/2026,Advisory hours,7165.46
+INV-0260,Blue Cloud Hosting,2026-07-14,Cloud servers,3945.47
+INV-0187,Northwind Paper Ltd,11/08/2026,Printer paper,364.59
+INV-0249,Swift  Couriers,25.05.2026,Parcel delivery,26.38
+INV-0083,NORTHWIND PAPER,2026-02-06,Printer paper,265.16
+INV-0085,Swift  Couriers,2026-11-03,Parcel delivery,"71,92"
+INV-0344,Blue Cloud Hosting,11/05/2026,Cloud servers,"2.717,80"
+INV-0285,Bright Cleaning,2026-08-04,Office cleaning,551.43
+INV-0023,Bright Cleaning GmbH,29/10/2026,Office cleaning,"372,94"
+INV-0119,Penrose Consulting LLP,24.07.2026,Advisory hours,8393.97
+INV-0194,Penrose Consulting,24.03.2026,Advisory hours,6482.27
+INV-0224,Blue Cloud Hosting Inc,08/01/2026,Cloud servers,"3.803,43"
+INV-0075,Northwind Paper Ltd,27/09/2026,Printer paper,295.43
+INV-0342,Northwind Paper Ltd,04.10.2026,Printer paper,239.32
+INV-0095,Desk & Chair Co,2026-10-19,Office furniture,2112.10
+INV-0154,Northwind Paper Ltd,24.05.2026,Printer paper,69.07
+INV-0228,Blue Cloud Hosting,2026-01-01,Cloud servers,1036.41
+INV-0276,Bright Cleaning GmbH,05/05/2026,Office cleaning,612.95
+INV-0256,blue cloud hosting inc.,2026-04-29,Cloud servers,"2.444,78"
+INV-0004,Desk & Chair Co,05.03.2026,Office furniture,2376.51
+INV-0165,Swift Couriers SRL,2026-11-02,Parcel delivery,"33,57"
+INV-0330,NORTHWIND PAPER,31.05.2026,Printer paper,266.30
+INV-0201,Bright Cleaning,2026-08-27,Office cleaning,394.10
+INV-0272,Swift Couriers SRL,06/11/2026,Parcel delivery,"188,49"
+INV-0150,Northwind Paper Ltd.,31/01/2026,Printer paper,106.28
+INV-0297,Penrose Consulting LLP,2026-05-31,Advisory hours,"3.750,19"
+INV-0354,Northwind Paper Ltd,2026-06-23,Printer paper,"112,36"
+INV-0235,Northwind Paper Ltd.,17.05.2026,Printer paper,268.91
+INV-0232,Bright Cleaning,2026-10-03,Office cleaning,302.54
+INV-0195,Blue Cloud Hosting,31.08.2026,Cloud servers,"1.467,19"
+INV-0057,Bright Cleaning GmbH,15/10/2026,Office cleaning,311.15
+INV-0144,NORTHWIND PAPER,2026-06-23,Printer paper,298.60
+INV-0299,Blue Cloud Hosting Inc,09.11.2026,Cloud servers,3662.52
+INV-0077,Blue Cloud Hosting,29/05/2026,Cloud servers,2281.63
+INV-0006,Bright Cleaning GmbH,2026-03-15,Office cleaning,516.27
+INV-0255,Desk & Chair Co,27/06/2026,Office furniture,2399.44
+INV-0061,Blue Cloud Hosting,18/08/2026,Cloud servers,"1.325,12"
+INV-0282,SWIFT COURIERS SRL,2026-07-30,Parcel delivery,189.40
+INV-0211,SWIFT COURIERS SRL,19/01/2026,Parcel delivery,61.75
+INV-0003,Bright Cleaning,2026-08-03,Office cleaning,"327,94"
+INV-0053,Blue Cloud Hosting Inc,26.09.2026,Cloud servers,2482.70
+INV-0212,Penrose Consulting,2026-06-17,Advisory hours,"8.267,89"
+INV-0066,Swift  Couriers,13.06.2026,Parcel delivery,36.67
+INV-0372,SWIFT COURIERS SRL,2026-08-22,Parcel delivery,"227,24"
+INV-0244,NORTHWIND PAPER,2026-01-24,Printer paper,63.68
+INV-0049,Penrose Consulting LLP,2026-03-13,Advisory hours,5036.67
+INV-0266,Blue Cloud Hosting,2026-05-07,Cloud servers,3141.80
+INV-0142,Penrose Consulting,2026-06-07,Advisory hours,"2.387,16"
+INV-0347,Desk & Chair Co,2026-10-29,Office furniture,"624,39"
+INV-0056,Desk & Chair Co,30.01.2026,Office furniture,"733,96"
+INV-0326,Penrose Consulting LLP,30/08/2026,Advisory hours,"3.485,94"
+INV-0173,Desk & Chair Co,07.04.2026,Office furniture,916.89
+INV-0214,DESK & CHAIR CO.,24.10.2026,Office furniture,1768.51
+INV-0080,Penrose Consulting,10.08.2026,Advisory hours,6595.57
+INV-0272,Swift Couriers SRL,06/11/2026,Parcel delivery,"188,49"
+INV-0387,Bright Cleaning GmbH,22/09/2026,Office cleaning,328.54
+INV-0056,Desk & Chair Co,30.01.2026,Office furniture,"733,96"
+INV-0182,Bright Cleaning,08.10.2026,Office cleaning,493.40
+INV-0309,Northwind Paper Ltd.,2026-07-07,Printer paper,162.87
+INV-0199,Penrose Consulting,04.08.2026,Advisory hours,"4.157,48"
+INV-0265,Desk & Chair Co,09.04.2026,Office furniture,778.58
+INV-0032,Bright Cleaning,09.06.2026,Office cleaning,"334,35"
+INV-0366,DESK & CHAIR CO.,2026-07-11,Office furniture,"2.238,46"
+INV-0179,Blue Cloud Hosting Inc,20/01/2026,Cloud servers,"2.043,00"
+INV-0035,Swift  Couriers,26.11.2026,Parcel delivery,217.88
+INV-0283,Bright Cleaning,21.09.2026,Office cleaning,"605,08"
+INV-0082,Penrose Consulting LLP,2026-03-13,Advisory hours,4832.88
+INV-0012,Bright Cleaning,26/03/2026,Office cleaning,"602,86"
+INV-0030,DESK & CHAIR CO.,12.07.2026,Office furniture,"499,09"
+INV-0152,blue cloud hosting inc.,26.09.2026,Cloud servers,"3.213,56"
+INV-0111,Bright Cleaning,06.09.2026,Office cleaning,"457,63"
+INV-0146,Blue Cloud Hosting,2026-06-09,Cloud servers,"3.274,16"
+INV-0139,Bright Cleaning GmbH,14.05.2026,Office cleaning,389.43
+INV-0252,Northwind Paper Ltd,03.10.2026,Printer paper,243.80
+,Bright Cleaning,2026-05-07,Office cleaning,310.00
+INV-0286,blue cloud hosting inc.,2026-06-05,Cloud servers,3198.56
+INV-0166,Bright Cleaning,2026-02-03,Office cleaning,559.82
+INV-0123,Penrose Consulting,2026-05-03,Advisory hours,4105.85
+INV-0084,Northwind Paper Ltd.,13.02.2026,Printer paper,279.48
+INV-0181,Bright Cleaning GmbH,2026-07-10,Office cleaning,374.06
+INV-0386,Blue Cloud Hosting,10.07.2026,Cloud servers,2682.25
+INV-0203,Northwind Paper Ltd,15.08.2026,Printer paper,221.56
+INV-0300,Desk & Chair Co,22.11.2026,Office furniture,"2.121,19"
+INV-0197,Northwind Paper Ltd.,15/10/2026,Printer paper,343.29
+INV-0355,NORTHWIND PAPER,18/01/2026,Printer paper,240.66
+INV-0263,DESK & CHAIR CO.,15.06.2026,Office furniture,548.44
+INV-0097,Bright Cleaning GmbH,13/10/2026,Office cleaning,"320,31"
+INV-0350,Swift  Couriers,20.11.2026,Parcel delivery,"123,91"
+INV-0171,SWIFT COURIERS SRL,24/05/2026,Parcel delivery,148.22
+INV-0357,SWIFT COURIERS SRL,13.06.2026,Parcel delivery,147.65
+INV-0016,Penrose Consulting,08/06/2026,Advisory hours,6529.90
+INV-0159,Northwind Paper Ltd.,01/02/2026,Printer paper,132.53
+INV-0241,Desk & Chair Co,2026-10-27,Office furniture,332.84
+INV-0245,DESK & CHAIR CO.,2026-02-03,Office furniture,2217.33
+INV-0314,Northwind Paper Ltd.,24.07.2026,Printer paper,300.16
+INV-0156,NORTHWIND PAPER,2026-08-31,Printer paper,110.46
+INV-0346,Bright Cleaning,24/10/2026,Office cleaning,"508,42"
+INV-0236,Swift Couriers SRL,2026-06-01,Parcel delivery,165.87
+INV-0188,Desk & Chair Co,2026-07-06,Office furniture,"1.233,13"
+INV-0281,Blue Cloud Hosting,01.09.2026,Cloud servers,2487.79
+INV-0104,Northwind Paper Ltd.,2026-09-04,Printer paper,"61,84"
+INV-0198,Northwind Paper Ltd.,19/07/2026,Printer paper,255.83
+INV-0333,DESK & CHAIR CO.,31/01/2026,Office furniture,893.26
+INV-0114,NORTHWIND PAPER,11/04/2026,Printer paper,296.69
+INV-0292,Blue Cloud Hosting,04/09/2026,Cloud servers,908.35
+INV-0313,blue cloud hosting inc.,2026-06-12,Cloud servers,"3.110,86"
+INV-0340,Northwind Paper Ltd.,2026-05-28,Printer paper,339.96
+INV-0359,Blue Cloud Hosting,2026-03-30,Cloud servers,"1.019,76"
+INV-0280,Blue Cloud Hosting,23.09.2026,Cloud servers,1979.44
+INV-0045,Bright Cleaning GmbH,2026-07-25,Office cleaning,"597,34"
+INV-0125,Blue Cloud Hosting,20/08/2026,Cloud servers,3709.40
+INV-0141,DESK & CHAIR CO.,01.05.2026,Office furniture,"1.435,46"
+INV-0382,SWIFT COURIERS SRL,14/04/2026,Parcel delivery,17.36
+INV-0296,Swift Couriers SRL,2026-11-21,Parcel delivery,151.88
+INV-0209,Swift Couriers SRL,11/11/2026,Parcel delivery,79.62
+INV-0151,Penrose Consulting,2026-02-27,Advisory hours,8982.71
+INV-0068,Northwind Paper Ltd,2026-02-27,Printer paper,394.63
+INV-0262,DESK & CHAIR CO.,17.06.2026,Office furniture,1376.07
+INV-0064,blue cloud hosting inc.,2026-02-18,Cloud servers,2134.60
+INV-0226,Swift  Couriers,06.01.2026,Parcel delivery,28.19
+INV-0076,NORTHWIND PAPER,03.04.2026,Printer paper,112.64
+INV-0274,Penrose Consulting LLP,25.11.2026,Advisory hours,6900.55
+INV-0303,Bright Cleaning GmbH,15.03.2026,Office cleaning,"580,17"
+INV-0239,Penrose Consulting LLP,2026-10-02,Advisory hours,5286.45
+INV-0044,blue cloud hosting inc.,11/08/2026,Cloud servers,3346.32
+INV-0138,Northwind Paper Ltd.,2026-02-20,Printer paper,65.33
+INV-0264,blue cloud hosting inc.,2026-03-06,Cloud servers,1935.57
+INV-0305,SWIFT COURIERS SRL,2026-08-27,Parcel delivery,103.12
+INV-0031,Swift  Couriers,31/08/2026,Parcel delivery,43.87
+INV-0062,NORTHWIND PAPER,2026-05-04,Printer paper,"194,20"
+INV-0086,Blue Cloud Hosting,18.05.2026,Cloud servers,"2.282,06"
+INV-0332,Penrose Consulting LLP,13/11/2026,Advisory hours,2557.76
+INV-0178,SWIFT COURIERS SRL,04/01/2026,Parcel delivery,39.86
+INV-0157,SWIFT COURIERS SRL,06/07/2026,Parcel delivery,188.27
+INV-0058,Swift Couriers SRL,10.11.2026,Parcel delivery,243.74
+INV-0148,blue cloud hosting inc.,2026-09-06,Cloud servers,2192.79
+INV-0181,Bright Cleaning GmbH,2026-07-10,Office cleaning,374.06
+INV-0122,Bright Cleaning,01/08/2026,Office cleaning,"437,47"
+INV-0223,DESK & CHAIR CO.,2026-06-04,Office furniture,"1.534,37"
+INV-0007,Desk & Chair Co,20.10.2026,Office furniture,1651.45
+INV-0267,blue cloud hosting inc.,2026-06-17,Cloud servers,"3.862,96"
+INV-0063,Blue Cloud Hosting Inc,26/11/2026,Cloud servers,"2.946,80"
+INV-0129,SWIFT COURIERS SRL,23/06/2026,Parcel delivery,191.75
+INV-0052,Bright Cleaning GmbH,26.10.2026,Office cleaning,626.02
+INV-0319,Penrose Consulting LLP,03.04.2026,Advisory hours,8084.44
+INV-0019,Penrose Consulting,2026-05-07,Advisory hours,4785.28
+INV-0278,Penrose Consulting LLP,04/04/2026,Advisory hours,8261.46
+INV-0322,Northwind Paper Ltd,09/08/2026,Printer paper,243.88
+INV-0140,Swift Couriers SRL,24/08/2026,Parcel delivery,80.47
+INV-0320,NORTHWIND PAPER,08.07.2026,Printer paper,"353,89"
+INV-0348,Penrose Consulting,29.05.2026,Advisory hours,4539.78
+INV-0137,Penrose Consulting,05.06.2026,Advisory hours,8737.04
+INV-0318,Blue Cloud Hosting Inc,2026-01-21,Cloud servers,2967.71
+INV-0329,Bright Cleaning GmbH,06.04.2026,Office cleaning,669.12
+INV-0018,Blue Cloud Hosting,2026-11-09,Cloud servers,"1.263,00"
+INV-0021,DESK & CHAIR CO.,2026-05-23,Office furniture,1810.03
+INV-0024,Desk & Chair Co,09.07.2026,Office furniture,1583.06
+INV-0325,Desk & Chair Co,2026-03-21,Office furniture,1267.30
+INV-0233,Penrose Consulting,2026-08-20,Advisory hours,3227.74
+INV-0398,Desk & Chair Co,27/09/2026,Office furniture,235.09
+INV-0204,blue cloud hosting inc.,12.02.2026,Cloud servers,3758.59
+INV-0216,DESK & CHAIR CO.,2026-03-16,Office furniture,996.59
+INV-0072,NORTHWIND PAPER,2026-05-18,Printer paper,377.81
+INV-0116,Swift  Couriers,2026-08-08,Parcel delivery,192.58
+INV-0011,Penrose Consulting LLP,18.08.2026,Advisory hours,4015.56
+INV-0343,Blue Cloud Hosting,08.06.2026,Cloud servers,2781.38
+INV-0259,Northwind Paper Ltd.,10.07.2026,Printer paper,"114,20"
+INV-0103,SWIFT COURIERS SRL,2026-11-30,Parcel delivery,189.66
+INV-0222,Desk & Chair Co,01/07/2026,Office furniture,863.79
+INV-0167,Bright Cleaning GmbH,2026-02-23,Office cleaning,"695,13"
